@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+.odd {
+  background-color: lightpink;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#ele2 {
+  color: blue;
+  font-size: 32px;
+}
+
+.ele3 {
+  font-size: 24px;
+}
+
+#ele4 {
+  background-color: lightgreen;
+  font-size: 24px;
+  font-weight: bold;
+}
